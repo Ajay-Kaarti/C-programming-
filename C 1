@@ -1,0 +1,116 @@
+#include <stdio.h>
+float main() {
+//code1
+float length, breadth, area;
+printf("enter the dimensions to calculate area:\n");
+printf("enter the length:");
+scanf("%f",&length);
+printf("enter the breadth:\n");
+scanf("%f",&breadth);
+area=length*breadth;
+printf("the area is :\n%.2f",area);
+
+//code2
+
+float mark1, mark2, mark3, total;
+printf("enter the marks:\n"); printf("enter the marks of subject1 :\n");
+scanf("%f", &mark1);
+printf("enter the marks of subject 2:\n");
+scanf("%f", &mark2);
+printf("enter the marks of subject 3:\n");
+scanf("%f", &mark3);
+total = mark1 + mark2 + mark3;
+printf("the total marks are: %.2f\n", total);
+
+//code3
+
+float pr, cr, uc;
+printf("enter the mentioned to get the readings consumed:\n");
+printf("enter the previous reading :\n");
+scanf("%f", &pr);
+printf("enter the current reading :\n");
+scanf("%f", &cr);
+uc = cr - pr;
+printf("the no. of units consumed are: %.2f\n",uc);
+
+//code 4
+
+float min, hrs;
+printf("enter the no of minutes:");
+scanf("%f", &min);
+hrs= min/60;
+printf("the no of hours are: %.2f\n" ,hrs);
+
+//code5
+
+float mt, at, et, avgtemp;
+printf("enter the temperatures to calculate the average:\n"); 
+printf("enter the morning temperature:\n");
+scanf("%f", &mt);
+printf("enter the afternoon temerature:\n");
+scanf("%f", &at);
+printf("enter the evening temperature :\n");
+scanf("%f", &et);
+avgtemp=(mt + at + et)/3;
+printf("the avg temperature: %.2f",avgtemp);
+
+//code6
+
+float pp, dis, discam;
+printf("enter the product price:\n");
+scanf("%f", &pp);
+printf("enter the product dicount:\n" );
+scanf("%f", &dis);
+discam=(pp*dis)/100;
+printf("the discounted price is\n%.2f\n",discam);
+
+//code7
+
+float boys, girls, str;
+printf("enter the no of boys:\n");
+scanf("%f", &boys);
+printf("enter the no of girls:\n");
+scanf("%f", &girls);
+str= boys + girls;
+printf("the strength of the class is:\n %.2f\n",str);
+
+//Code8
+
+float hr, mins, sec1, sec2, tsec;
+printf("enter the no of hours:\n");
+scanf("%f", &hr);
+printf("enter the no of minutes:\n");
+scanf("%f", &mins);
+sec1= hr*3600;
+sec2= mins*60;
+tsec= sec1 + sec2;
+printf ("the total no of secons are: % .2f\n",tsec);
+
+//Code9
+
+float om, mm, perc;
+printf("Enter obtained marks: ");
+scanf("%f", &om);
+printf("Enter maximum marks: ");
+scanf("%f", &mm);
+perc = (om * 100)/mm;
+printf("Percentage:\n%.2f\n", perc);
+
+//Code10
+
+float wb1, wb2, tw ;
+printf("enter the weights in kg:");
+printf(" enter the weight of box 1:\n");
+scanf("%f",&wb1);
+printf(" enter the weight of box 2 :\n");
+scanf("%f",&wb2);
+printf("Before swapping:\n");
+printf("Box 1 weight: %f\n", wb1);
+printf("Box 2 weight: %f\n", wb2);
+tw= wb1;
+wb1 = wb2;
+wb2 = tw;
+printf("After swapping:\n");
+printf("Box 1 weight: \n%.2f \n", wb1);
+printf("Box 2 weight: \n%.2f\n", wb2);
+}
